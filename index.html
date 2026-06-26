@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Prosper · Full-Stack Developer Portfolio</title>
+    <meta content="Full-stack developer and Business Information Technology student based in Malawi" name="description">
+    <meta content="Prosper, Full-Stack Developer, React, Node.js, MySQL, Firebase, Malawi" name="keywords">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Vendor CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ======= Mobile Header Toggle ======= -->
+    <button class="header-toggle" id="headerToggle" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i>
+    </button>
+
+    <!-- ======= Header / Sidebar ======= -->
+    <header id="header" class="header dark-background d-flex flex-column">
+
+        <div class="profile-img">
+            <img src="images/profile.jpg" alt="Prosper">
+        </div>
+
+        <a href="index.html" class="logo d-flex align-items-center justify-content-center" style="text-decoration: none;">
+            <h1 class="sitename">Prosper Black</h1>
+        </a>
+
+        <div class="social-links text-center">
+            <a href="mailto:prosblk2@gmail.com" target="_blank" class="email" aria-label="Email"><i class="bi bi-envelope"></i></a>
+            <a href="https://www.facebook.com/prosblk2" target="_blank" class="facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.github.com/prosper265" target="_blank" class="github" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="https://linkedin.com/in/prosper-black-640710330" target="_blank" class="linkedin" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+
+        <nav id="navmenu" class="navmenu">
+            <ul>
+                <li><a href="#hero" style="text-decoration: none;"><i class="bi bi-house navicon"></i>Home</a></li>
+                <li><a href="#about" style="text-decoration: none;"><i class="bi bi-person navicon"></i>About</a></li>
+                <li><a href="#resume" style="text-decoration: none;"><i class="bi bi-file-earmark-text navicon"></i>Resume</a></li>
+                <li><a href="#portfolio" style="text-decoration: none;"><i class="bi bi-images navicon"></i>Projects</a></li>
+                <li><a href="#contact" style="text-decoration: none;"><i class="bi bi-envelope navicon"></i>Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ======= Main Content ======= -->
+    <main class="main">
+
+        <!-- ======= Hero Section ======= -->
+        <section id="hero" class="hero section">
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+                <h2>PROSPER BLACK</h2>
+                <p>I'm <span class="typed" data-typed-items="a Full-Stack Developer, a Business Information Technology Student, a Problem Solver, a Tech Enthusiast"></span></p>
+            </div>
+        </section>
+
+        <!-- ======= About Section ======= -->
+        <section id="about" class="about section">
+
+            <div class="container section-title" data-aos="fade-up">
+                <h2>About</h2>
+                <p>Full-stack developer and final-year Business Information Technology student with hands-on experience building scalable web and mobile applications using React, Node.js, MySQL, and Firebase.</p>
+            </div>
+
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+                <div class="row gy-4 justify-content-center">
+                    <div class="col-lg-4">
+                        <img src="images/profile.jpg" style="width:100%; height:280px; border-radius:12px; object-fit:cover; border:4px solid var(--primary);" alt="Prosper" />
+                    </div>
+                    <div class="col-lg-8 content">
+                        <h2>Full-Stack Developer &amp; BIT Student</h2>
+                        <p class="fst-italic py-3">
+                            Passionate about leveraging technology to solve real-world challenges in Malawi — particularly in digital platforms, sustainability, and data-driven solutions.
+                        </p>
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <ul>
+                                    <li><i class="bi bi-chevron-right"></i> <strong>Location:</strong> <span>Blantyre, Malawi</span></li>
+                                    <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>prosblk2@gmail.com</span></li>
+                                    <li><i class="bi bi-chevron-right"></i> <strong>GitHub:</strong> <span><a href="https://www.github.com/prosper265" target="_blank">github.com/prosper265</a></span></li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-6">
+                                <ul>
+                                    <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>BSc Business IT (expected 2027)</span></li>
+                                    <li><i class="bi bi-chevron-right"></i> <strong>University:</strong> <span>Malawi University of Science &amp; Technology</span></li>
+                                    <li><i class="bi bi-chevron-right"></i> <strong>Availability:</strong> <span>Open to opportunities</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <p class="py-3">
+                            Skilled in system design, database management, and secure authentication systems. I enjoy building products that make a difference, from waste marketplaces to secure voting platforms and social task marketplaces.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ======= Skills Section ======= -->
+        <section id="skills" class="skills section light-background">
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Technical Skills</h2>
+                <p>Core competencies across programming, databases, backend, and business domains.</p>
+            </div>
+
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+                <div class="row skills-content skills-animation">
+
+                    <div class="col-lg-6">
+
+                        <div class="progress">
+                            <span class="skill"><span>JavaScript / React</span> <i class="val">75%</i></span>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" style="background-color: red; width: 75%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress">
+                            <span class="skill"><span>Node.js / Express</span> <i class="val">85%</i></span>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" style="background-color: blue; width: 85%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress">
+                            <span class="skill"><span>Java (OOP)</span> <i class="val">80%</i></span>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" style="background-color: green; width: 80%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress">
+                            <span class="skill"><span>Python</span> <i class="val">70%</i></span>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" style="background-color: purple; width: 70%;"></div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-6">
+
+                        <div class="progress">
+                            <span class="skill"><span>MySQL / PostgreSQL</span> <i class="val">85%</i></span>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" style="background-color: orange; width: 85%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress">
+                            <span class="skill"><span>Firebase / Firestore</span> <i class="val">75%</i></span>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" style="background-color: pink; width: 75%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress">
+                            <span class="skill"><span>PHP / Flutter</span> <i class="val">60%</i></span>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" style="background-color: gray; width: 60%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="progress">
+                            <span class="skill"><span>JWT / Authentication</span> <i class="val">80%</i></span>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" style="background-color: blue; width: 80%;"></div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= Resume Section ======= -->
+        <section id="resume" class="resume section">
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Resume</h2>
+                <p>Education, professional experience, and key projects that define my journey as a developer.</p>
+            </div>
+
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+
+                        <h3 class="resume-title">Education</h3>
+                        <div class="resume-item">
+                            <h4>Bachelor of Science in Business Information Technology</h4>
+                            <h5>Jan 2023 – Dec 2026 · <span style="font-weight:400;">Expected 2027</span></h5>
+                            <p><em>Malawi University of Science and Technology</em></p>
+                            <p><strong>Relevant coursework:</strong> Object-Oriented Programming (Java), Web Development, Mobile Application Development, Machine Learning, System Design and Analysis, Database Management, Server Administration, Corporate Finance, Marketing, Project Management, Human Resources Management, Operating Systems.</p>
+                        </div>
+
+                        <h3 class="resume-title" style="margin-top:30px;">Business &amp; Soft Skills</h3>
+                        <div class="resume-item">
+                            <ul>
+                                <li><strong>Business:</strong> Marketing, Corporate Finance, Organizational Behavior, Operations Management, Basic HR Knowledge</li>
+                                <li><strong>Soft Skills:</strong> Communication, Teamwork, Problem-solving, Adaptability, Collaboration, Continuous Learning, Initiative</li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+
+                        <h3 class="resume-title">Projects &amp; Experience</h3>
+
+                        <div class="resume-item">
+                            <h4>EcoCycle Hub · Online Waste Marketplace</h4>
+                            <h5>Mar 2025 – Aug 2025</h5>
+                            <p><em>React (Vite), Express.js, MySQL, Tailwind CSS</em></p>
+                            <ul>
+                                <li>Built responsive frontend with listing creation, filtering, editing &amp; management.</li>
+                                <li>Designed RESTful API endpoints &amp; relational MySQL schema.</li>
+                                <li>Implemented secure authentication with email/password + token-based recovery.</li>
+                                <li>Integrated Google social login for improved accessibility.</li>
+                            </ul>
+                            <div class="tech-stack">
+                                <span>React</span><span>Express</span><span>MySQL</span><span>Tailwind</span><span>JWT</span>
+                            </div>
+                        </div>
+
+                        <div class="resume-item">
+                            <h4>VoteBoard · Secure Online Voting Platform</h4>
+                            <h5>Mar 2026 – Apr 2026</h5>
+                            <p><em>React (Vite), Tailwind CSS, Express.js, Firebase Firestore</em></p>
+                            <ul>
+                                <li>Secure voting interface with email + PIN-based voter authentication.</li>
+                                <li>Admin dashboard for candidate/voter management &amp; voting sessions.</li>
+                                <li>Bulk voter import via CSV with automated PIN generation &amp; email notifications.</li>
+                                <li>JWT, Firebase Admin SDK, rate limiting for enhanced security.</li>
+                            </ul>
+                            <div class="tech-stack">
+                                <span>React</span><span>Firebase</span><span>Express</span><span>JWT</span>
+                            </div>
+                        </div>
+
+                        <div class="resume-item">
+                            <h4>EarnTrust · Social Task Marketplace</h4>
+                            <h5>May 2026 – Jun 2026</h5>
+                            <p><em>React (Vite), Tailwind CSS, Express.js, PostgreSQL (Neon), Redis, JWT, Cloudinary, Render</em></p>
+                            <ul>
+                                <li>Dual-role platform: workers earn by completing social tasks; creators launch paid campaigns.</li>
+                                <li>JWT authentication, phone login, password reset, Redis session management.</li>
+                                <li>Task claiming with proof submission (Cloudinary) &amp; automated verification.</li>
+                                <li>Admin panel, real-time analytics, referral system (10% commission).</li>
+                                <li>Deployed on Render + Vercel with rate limiting, Helmet &amp; CORS protection.</li>
+                            </ul>
+                            <div class="tech-stack">
+                                <span>React</span><span>PostgreSQL</span><span>Redis</span><span>JWT</span><span>Cloudinary</span><span>Render</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= Portfolio / Projects Section ======= -->
+        <section id="portfolio" class="portfolio section light-background">
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Projects</h2>
+                <p>A showcase of full-stack applications I've built — each solving a real-world need with modern technology.</p>
+            </div>
+
+            <div class="container">
+
+                <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+                    <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+                        <!-- EcoCycle Hub -->
+                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-fullstack filter-react filter-node">
+                            <div class="portfolio-content h-100">
+                                <div style="height:200px; background:#e8edf5; display:flex; align-items:center; justify-content:center; font-size:48px; color:var(--primary);">
+                                    <img src="images/ecocycle.png" alt="Ecocycle Hub">
+                                </div>
+                                <div class="portfolio-info">
+                                    <a href="#eco" id="eco">
+                                        <h4>EcoCycle Hub</h4>
+                                    </a>
+                                    <p>Online waste marketplace with secure auth and listing management.</p>
+                                    <div class="tech-tags">
+                                        <span>React</span><span>Express</span><span>MySQL</span><span>Tailwind</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- VoteBoard -->
+                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-fullstack filter-react">
+                            <div class="portfolio-content h-100">
+                                <div style="height:200px; background:#e8edf5; display:flex; align-items:center; justify-content:center; font-size:48px; color:var(--primary);">
+                                    <img src="images/voteboardy.png" alt="VoteBoard">
+                                </div>
+                                <div class="portfolio-info">
+                                    <a href="https://voteboard-xyz.vercel.app/" target="_blank">
+                                        <h4>VoteBoard</h4>
+                                    </a>
+                                    <p>Secure online voting platform with admin dashboard and PIN auth.</p>
+                                    <div class="tech-tags">
+                                        <span>React</span><span>Firebase</span><span>Express</span><span>JWT</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- EarnTrust -->
+                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-fullstack filter-react filter-node">
+                            <div class="portfolio-content h-100">
+                                <div style="height:200px; background:#e8edf5; display:flex; align-items:center; justify-content:center; font-size:48px; color:var(--primary);">
+                                    <img src="images/earntrust.png" alt="EarnTrust">
+                                </div>
+                                <div class="portfolio-info">
+                                    <a href="https://earntrustmw.vercel.app" target="_blank">
+                                        <h4>EarnTrust</h4>
+                                    </a>
+                                    <p>Social task marketplace with dual-role system and real-time analytics.</p>
+                                    <div class="tech-tags">
+                                        <span>React</span><span>PostgreSQL</span><span>Redis</span><span>Cloudinary</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ======= Contact Section ======= -->
+        <section id="contact" class="contact section">
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Contact</h2>
+                <p>Have a project in mind or just want to connect? Reach out — I'd love to hear from you.</p>
+            </div>
+
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+                <div class="row gy-4">
+
+                    <div class="col-lg-5">
+
+                        <div class="info-wrap">
+                            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                                <i class="bi bi-geo-alt flex-shrink-0"></i>
+                                <div>
+                                    <h3>Location</h3>
+                                    <p>Blantyre, Malawi</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+                                <i class="bi bi-envelope flex-shrink-0"></i>
+                                <div>
+                                    <h3>Email</h3>
+                                    <p><a href="mailto:prosblk2@gmail.com">prosblk2@gmail.com</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+                                <i class="bi bi-github flex-shrink-0"></i>
+                                <div>
+                                    <h3>GitHub</h3>
+                                    <p><a href="https://www.github.com/prosper265" target="_blank">github.com/prosper265</a></p>
+                                </div>
+                            </div>
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d858.6221484364672!2d34.973866269544025!3d-15.781354708499338!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTXCsDQ2JzUyLjkiUyAzNMKwNTgnMjguMiJF!5e1!3m2!1sen!2smw!4v1782477468906!5m2!1sen!2smw" frameborder="0" style="border:0; width:100%; height:220px; border-radius:10px; margin-top:16px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-7">
+                        <!-- ========================================================== -->
+                        <!--  FORMPREE INTEGRATION – Vanilla JS (Ajax)                   -->
+                        <!--  Endpoint: https://formspree.io/f/mlgybjpr                  -->
+                        <!-- ========================================================== -->
+                        <form id="my-form" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+                            <div class="row gy-4">
+                                <div class="col-md-6">
+                                    <label for="name-field" class="pb-2">Your Name</label>
+                                    <input type="text" name="name" id="name-field" class="form-control" required data-fs-field>
+                                    <span data-fs-error="name" style="color: #e74c3c; font-size: 0.9rem;"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email-field" class="pb-2">Your Email</label>
+                                    <input type="email" class="form-control" name="email" id="email-field" required data-fs-field>
+                                    <span data-fs-error="email" style="color: #e74c3c; font-size: 0.9rem;"></span>
+                                </div>
+                                <div class="col-md-12">
+                                    <label for="subject-field" class="pb-2">Subject</label>
+                                    <input type="text" class="form-control" name="subject" id="subject-field" required data-fs-field>
+                                    <span data-fs-error="subject" style="color: #e74c3c; font-size: 0.9rem;"></span>
+                                </div>
+                                <div class="col-md-12">
+                                    <label for="message-field" class="pb-2">Message</label>
+                                    <textarea class="form-control" name="message" rows="8" id="message-field" required data-fs-field></textarea>
+                                    <span data-fs-error="message" style="color: #e74c3c; font-size: 0.9rem;"></span>
+                                </div>
+                                <div class="col-md-12 text-center">
+                                    <!-- Success message (hidden by default) -->
+                                    <div data-fs-success style="display: none; color: #28a745; font-weight: 500; margin-bottom: 1rem;">
+                                        Your message has been sent. Thank you!
+                                    </div>
+                                    <!-- General error message (hidden by default) -->
+                                    <div data-fs-error style="display: none; color: #e74c3c; font-weight: 500; margin-bottom: 1rem;">
+                                        Oops! Something went wrong. Please try again.
+                                    </div>
+                                    <button type="submit" data-fs-submit-btn class="btn btn-primary">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                        <!-- ========================================================== -->
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ======= Footer ======= -->
+    <footer id="footer" class="footer position-relative light-background">
+        <div class="container">
+            <div class="copyright text-center">
+                <p>© <span>Copyright</span> <strong class="px-1 sitename">Prosper Black</strong> <span>All Rights Reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======= Scroll Top ======= -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+        <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <!-- ======= Vendor JS ======= -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+    </script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js">
+    </script>
+    <script src="https://unpkg.com/purecounterjs@1.0.0/dist/purecounter_vanilla.js">
+    </script>
+
+    <!-- ======= Formspree Ajax Library ======= -->
+    <script>
+        // Initialize Formspree – this must run before the library loads
+        window.formspree = window.formspree || function() {
+            (formspree.q = formspree.q || []).push(arguments);
+        };
+        formspree('initForm', {
+            formElement: '#my-form',
+            formId: 'mlgybjpr'
+        });
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer>
+    </script>
+
+    <!-- ======= Your custom JS (if any) ======= -->
+    <script src="script.js">
+    </script>
+
+</body>
+
+</html>
